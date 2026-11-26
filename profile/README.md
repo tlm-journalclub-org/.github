@@ -12,6 +12,7 @@ Each session pairs an invited talk with a hands-on coding lab. Lab repositories 
 | [LLMlego](https://github.com/tlm-journalclub-org/LLMlego)                        | Word embeddings and the geometry of language |
 | [Multimodal Learning](https://github.com/tlm-journalclub-org/MultimodalLearning) | Multimodal learning                          |
 | [Diffusion Models](https://github.com/tlm-journalclub-org/diffusion-models-tlm) | Diffusion models, from DDPM to Stable Diffusion |
+| [Video Understanding](https://github.com/tlm-journalclub-org/VideoUnderstanding) | From images to video with foundation models |
 
 ## Links
 
